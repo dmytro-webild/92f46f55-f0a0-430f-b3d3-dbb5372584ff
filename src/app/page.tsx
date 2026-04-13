@@ -75,7 +75,7 @@ export default function LandingPage() {
         },
       ]}
       buttonAnimation="slide-up"
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CIznw66EMKICHOG1DhcWJh8Qxx/a-futuristic-digital-workspace-interface-1776102494702-945e95f3.png"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CIznw66EMKICHOG1DhcWJh8Qxx/a-futuristic-digital-workspace-interface-1776102494702-945e95f3.png?_wi=1"
       mediaAnimation="blur-reveal"
     />
   </div>
@@ -168,14 +168,14 @@ export default function LandingPage() {
           value: "01",
           title: "Strategy First",
           description: "Data-driven plans for your business goals.",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CIznw66EMKICHOG1DhcWJh8Qxx/abstract-icon-representing-conversion-op-1776102525274-ec74de95.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CIznw66EMKICHOG1DhcWJh8Qxx/abstract-icon-representing-conversion-op-1776102525274-ec74de95.png?_wi=1",
         },
         {
           id: "2",
           value: "02",
           title: "AI Build",
           description: "SEO and AI-structured site development.",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CIznw66EMKICHOG1DhcWJh8Qxx/abstract-icon-for-seo-magnifying-glass-o-1776102533689-a6a035c1.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CIznw66EMKICHOG1DhcWJh8Qxx/abstract-icon-for-seo-magnifying-glass-o-1776102533689-a6a035c1.png?_wi=1",
         },
         {
           id: "3",
@@ -203,7 +203,7 @@ export default function LandingPage() {
           quote: "Axiora completely transformed our online presence. We started getting leads within days of launch.",
           tag: "5 Stars",
           avatarSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CIznw66EMKICHOG1DhcWJh8Qxx/professional-headshot-of-a-happy-busines-1776102552221-5c3136c1.png",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CIznw66EMKICHOG1DhcWJh8Qxx/a-futuristic-digital-workspace-interface-1776102494702-945e95f3.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CIznw66EMKICHOG1DhcWJh8Qxx/a-futuristic-digital-workspace-interface-1776102494702-945e95f3.png?_wi=2",
           imageAlt: "Professional headshot of a happy business owner, soft studio lighting, neutral background.",
         },
         {
@@ -236,7 +236,7 @@ export default function LandingPage() {
           quote: "The AI integration has already boosted our traffic significantly.",
           tag: "5 Stars",
           avatarSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CIznw66EMKICHOG1DhcWJh8Qxx/professional-headshot-of-a-successful-ma-1776102580507-006b03ed.png",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CIznw66EMKICHOG1DhcWJh8Qxx/abstract-icon-representing-conversion-op-1776102525274-ec74de95.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CIznw66EMKICHOG1DhcWJh8Qxx/abstract-icon-representing-conversion-op-1776102525274-ec74de95.png?_wi=2",
           imageAlt: "Professional headshot of a happy business owner, soft studio lighting, neutral background.",
         },
         {
@@ -247,7 +247,7 @@ export default function LandingPage() {
           quote: "Professional, fast, and results-oriented. A+ team.",
           tag: "5 Stars",
           avatarSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CIznw66EMKICHOG1DhcWJh8Qxx/professional-headshot-of-a-modern-creati-1776102590448-81abdff6.png",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CIznw66EMKICHOG1DhcWJh8Qxx/abstract-icon-for-seo-magnifying-glass-o-1776102533689-a6a035c1.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CIznw66EMKICHOG1DhcWJh8Qxx/abstract-icon-for-seo-magnifying-glass-o-1776102533689-a6a035c1.png?_wi=2",
           imageAlt: "Professional headshot of a happy business owner, soft studio lighting, neutral background.",
         },
       ]}
