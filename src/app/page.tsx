@@ -6,13 +6,13 @@ import ContactSplit from '@/components/sections/contact/ContactSplit';
 import FaqSplitText from '@/components/sections/faq/FaqSplitText';
 import FeatureCardSixteen from '@/components/sections/feature/FeatureCardSixteen';
 import FooterCard from '@/components/sections/footer/FooterCard';
-import HeroLogoBillboard from '@/components/sections/hero/HeroLogoBillboard';
+import HeroCentered from '@/components/sections/hero/HeroCentered';
 import TextAbout from '@/components/sections/about/TextAbout';
 import MetricCardThree from '@/components/sections/metrics/MetricCardThree';
 import NavbarStyleCentered from '@/components/navbar/NavbarStyleCentered/NavbarStyleCentered';
 import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
 import TestimonialCardSixteen from '@/components/sections/testimonial/TestimonialCardSixteen';
-import { CheckCircle, Search, Shield, Smartphone, Target, Zap, ChevronRight } from "lucide-react";
+import { CheckCircle, ChevronRight, Target, Zap } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -43,17 +43,19 @@ export default function LandingPage() {
   </div>
 
   <div id="hero" data-section="hero">
-      <HeroLogoBillboard
+      <HeroCentered
+      title="Websites Built to Rank, Convert, and Win in the Age of AI"
+      description="We design high-converting websites optimized for Google and AI search—so your business gets found, trusted, and chosen. Helping Denver businesses grow with AI-optimized websites."
       background={{ variant: "sparkles-gradient" }}
-      logoText="Websites Built to Rank, Convert, and Win in the Age of AI"
-      description="We design high-converting websites optimized for Google and AI search—so your business gets found, trusted, and chosen. \n\nHelping Denver businesses grow with AI-optimized websites"
+      avatars={[
+        { src: "https://i.pravatar.cc/100?u=1", alt: "User 1" },
+        { src: "https://i.pravatar.cc/100?u=2", alt: "User 2" },
+        { src: "https://i.pravatar.cc/100?u=3", alt: "User 3" },
+      ]}
       buttons={[
         { text: "Get Your Free 5-Minute Website Audit Video", href: "#contact" },
         { text: "See How It Works", href: "#process" },
       ]}
-      buttonAnimation="slide-up"
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CIznw66EMKICHOG1DhcWJh8Qxx/a-futuristic-digital-workspace-interface-1776102494702-945e95f3.png?_wi=1"
-      mediaAnimation="blur-reveal"
     />
   </div>
 
