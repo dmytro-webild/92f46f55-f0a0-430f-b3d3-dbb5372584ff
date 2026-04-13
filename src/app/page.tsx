@@ -137,6 +137,7 @@ export default function LandingPage() {
       title="Get Your Free 5-Minute Website Audit Video"
       description="Record a personalized video breaking down what's missing from your SEO and how to fix it fast."
       useInvertedBackground={false}
+      background={{ variant: "sparkles-gradient" }}
     />
   </div>
 
